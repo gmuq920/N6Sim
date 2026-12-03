@@ -116,8 +116,14 @@ latency and RAM figures from ST's benchmark tables.
 | `st_yoloxn_d033_w025_256_int8.tflite` | ST model zoo (ST pretrained, COCO person) | ST SLA0044 |
 | `imagenet_labels.txt` | [pytorch/hub](https://github.com/pytorch/hub) | BSD-3-Clause |
 
-The ST YOLOX model is licensed under ST's SLA0044, which restricts redistribution and
-use to ST devices. This repository is private for that reason.
+Each model file keeps its own license, listed above. ST-pretrained models are covered
+by ST's [SLA0044](https://github.com/STMicroelectronics/stm32ai-modelzoo/blob/main/object_detection/LICENSE.md);
+please read it before reusing them.
+
+## License
+
+The source code of this project is released under the [MIT License](LICENSE).
+The MIT license applies to the code only, not to the model files.
 
 STM32 and STM32N6 are trademarks of STMicroelectronics. This project is not
 affiliated with or endorsed by STMicroelectronics.
